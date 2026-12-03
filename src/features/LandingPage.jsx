@@ -87,7 +87,7 @@ const PRICING_TIERS = [
       'Customer Debt (Madeni) Ledger',
       'Daily Sales & Expense Reports',
     ],
-    cta: 'Start 14-Day Free Trial',
+    cta: 'Start 21-days Free Trial',
     popular: true,
   },
   {
@@ -106,7 +106,7 @@ const PRICING_TIERS = [
       'Jasper PDF Statements & Tax Summaries',
       'Priority 24/7 Dedicated Support',
     ],
-    cta: 'Start 14-Day Free Trial',
+    cta: 'Start 21-days Free Trial',
     popular: false,
   },
   {
@@ -206,7 +206,7 @@ export default function LandingPage() {
 
               <div className={styles.heroCtaGroup}>
                 <div className={styles.heroCtaOrange}>
-                  <a href = "#pricing">Start 14-Day Free Trial</a>
+                  <a href = "#pricing">Start 21-days Free Trial</a>
                   <MdArrowForward />
                 </div>
                 <Link to="/login" className={styles.heroCtaGlass}>
@@ -541,7 +541,7 @@ export default function LandingPage() {
             Predictable Pricing for <span className={styles.textGlowOrange}>Ambitious business owners</span>
           </h2>
           <p className={styles.sectionSubtitle}>
-            All plans include a full 14-day free trial. Scale as your shop network grows.
+            All plans include a full 21-days free trial. Scale as your shop network grows.
           </p>
           <h2>Choose your plan below</h2>
         </div>
