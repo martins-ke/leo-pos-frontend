@@ -76,7 +76,7 @@ const PRICING_TIERS = [
   {
     name: 'Starter Counter',
     target: 'Single Retail Store',
-    price: 'KES 999',
+    price: 'KES 699',
     period: '/ month',
     description: 'Perfect for retail shops, minimarts, boutiques, and single kiosks.',
     features: [
@@ -93,7 +93,7 @@ const PRICING_TIERS = [
   {
     name: 'Business Pro',
     target: 'Multi-Branch Stores',
-    price: 'KES 3,500',
+    price: 'KES 2,999',
     period: '/ month',
     description: 'Engineered for growing retail brands operating across multiple locations.',
     features: [
@@ -112,7 +112,7 @@ const PRICING_TIERS = [
   {
     name: 'Enterprise Chain',
     target: 'Supermarkets & Franchises',
-    price: 'KES 8,500',
+    price: 'KES 4,999',
     period: '/ month',
     description: 'Custom configurations for large retail networks, supermarkets & wholesalers.',
     features: [
